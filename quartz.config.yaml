@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: esteinmetz.github.io
+  baseUrl: esteinmetz.github.io/my-notes
   ignorePatterns:
     - private
     - templates
