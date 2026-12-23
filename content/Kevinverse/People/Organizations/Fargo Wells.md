@@ -1,6 +1,6 @@
 A criminal organization often hired to deliver things.
 # Known Members
 - [ ] Archie
-- [ ] [[Louie]]
+- [ ] [[Kevinverse/People/Louie]]
 - [ ] Herbert
 - [ ] Roosier

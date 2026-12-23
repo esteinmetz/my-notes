@@ -10,7 +10,7 @@ Vice: Money, Slavery, Sex
 - [ ] Crime riddled place, smells slightly musty.  [[Party]] is currently at war with them it seems...
 - [x] Book about [[Airship]]: held by [[Frank Lechner]]
 - [ ] Slave market under town square.
-	- [ ] Currently occupied by the [[party]].
+	- [ ] Currently occupied by the [[Party]].
 ## Places
 1. Taverns
 	1. Miner's Delight

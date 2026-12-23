@@ -8,7 +8,7 @@ cold immunities
 # Session 2/16/2026
 [[Branlan (Brian)]] makes poison connections for [[Krebsbach (Erik)]] while the party spends a day doing stuff.  Gets a note "Talk to [[Tancreed]]" w/ address/time (at close).  We sell a small amount as proof of concept, and are told to come back in 3 days.  [[Krebsbach (Erik)]] sells them on the [[Healing Mage Organization]] as well.  [[Krebsbach (Erik)]] also discovers some #disease Cackle Fever...
 
-[[People/Party/Ronnie (Lorne)]] cons [[Vekea Thulgiaga (Niki)]] bad.  [[Ronnie (Lorne)]] comes and parties with us.  We (mostly) accept them, but they lie about bookkeeping for their guild.
+[[Ronnie (Lorne)]] cons [[Vekea Thulgiaga (Niki)]] bad.  [[Ronnie (Lorne)]] comes and parties with us.  We (mostly) accept them, but they lie about bookkeeping for their guild.
 
 [[Hellulth]] redirected scrying apparently and summoned a bunch of weird elemental zombies (exploded on death).  [[Krebsbach (Erik)]] discerned location, we regathered and teleported to new location.
 
@@ -42,7 +42,7 @@ Derek/Alex start fighting the summoners.  Erik drops the tower they're in while 
 
 Brian/Crystal/Niki race back towards the center of town.  A burrowing dragon attacks Brian.  
 
-We gather again, kill a bunch of dragons, then flee with some dragon corpses (1 G Black Dragon, 2 L Black Dragon).  That evening, there's an evil fog (like the old miasma) rolling in, with it there's the sound of a flute, we see [[Louie]] playing in a nearby tree.  When we approach him he turns into a wisp and melds into the fog.
+We gather again, kill a bunch of dragons, then flee with some dragon corpses (1 G Black Dragon, 2 L Black Dragon).  That evening, there's an evil fog (like the old miasma) rolling in, with it there's the sound of a flute, we see [[Kevinverse/People/Louie]] playing in a nearby tree.  When we approach him he turns into a wisp and melds into the fog.
 
 Gain a level (17)
 # Session 5/25/2025
@@ -70,13 +70,13 @@ Derek and I head to [[Frank Lechner]].
 We head down to the slave auction and quickly murder the slavers...
 
 # Session 2/1/2025
-Ancient silver dragon crashes in the area, (early rough symbol) image of [[Tiamat]] branded on the dragon’s back.  Autopsy shows death probably from dragon fight including acid burns.  Most likely either black or green dragon.  We resurrected it, its name is [[People/Side NPCs/Moon Watcher]].
+Ancient silver dragon crashes in the area, (early rough symbol) image of [[Tiamat]] branded on the dragon’s back.  Autopsy shows death probably from dragon fight including acid burns.  Most likely either black or green dragon.  We resurrected it, its name is [[Kevinverse/People/Side NPCs/Moon Watcher]].
 
 [[Tiamat]] brand can control dragons (early ones can fight back).  He says he was killed by a black.  [[Tiamat]] is trying to control everything…kobolds are completely under her control.
 
 Alter from the beginning of the game is closing (or maybe opening) a seal.  Orbs are super magic batteries.  #altar #lightOrb 
 
-[[People/Side NPCs/Moon Watcher]] gave us nothing other than a little information.
+[[Kevinverse/People/Side NPCs/Moon Watcher]] gave us nothing other than a little information.
 
 In [[Warthfeld]], 2 grannies ([[Petunia]] and [[Opal]]) have old people problems.  I heal them, and also birth a calf.  [[Warthfeld]] is FUCKING BORING!!!!!
 
@@ -116,9 +116,9 @@ We find some kobolds marching up a dry river, Erik diseases them again.  We com
 
 Underground, we find some dead [[Fargo Wells]] messengers ([[Archie]] + 1), and more signs of kobolds and [[Tiamat]].  We found a map of the “path” and a note: “Deliver 3 crystals following general route within 2 white marble gazebo for [[Bahamut]].”
 
-We find another city of Kobolds, this one in the process of murdering another [[Fargo Wells]].  Crystal swoops in and grabs a crystal while I disease them again.  As we head away, we find [[Louie]] melded into a wall and save him.
+We find another city of Kobolds, this one in the process of murdering another [[Fargo Wells]].  Crystal swoops in and grabs a crystal while I disease them again.  As we head away, we find [[Kevinverse/People/Louie]] melded into a wall and save him.
 
-We get to a giant, magical marble dais that looks like where the crystals are supposed to be delivered.  More dead [[Fargo Wells]] nearby.  [[Louie]] dies of a heart attack in the evening.  [[Party]] doesn't know, but Erik did it so we don’t get tattled on for not delivering.  We continue on, travel through dwarf lands and via caravans to get back to [[Skyholdt]], then wait for [[Nikolas Salvie (aka Nikolaj)|Nikolaj]] to catch up. #lightOrb 
+We get to a giant, magical marble dais that looks like where the crystals are supposed to be delivered.  More dead [[Fargo Wells]] nearby.  [[Kevinverse/People/Louie]] dies of a heart attack in the evening.  [[Party]] doesn't know, but Erik did it so we don’t get tattled on for not delivering.  We continue on, travel through dwarf lands and via caravans to get back to [[Skyholdt]], then wait for [[Nikolas Salvie (aka Nikolaj)|Nikolaj]] to catch up. #lightOrb 
 
 [[Nikolas Salvie (aka Nikolaj)|Nikolaj]] is chased back by winged kobolds and deinonychus (maybe other things too?).  They apparently destroyed the dam mechanism before coming.  We defended [[Skyholdt]] from a horde of Deinonychus that followed [[Nikolas Salvie (aka Nikolaj)|Nikolaj]], then built them a stone wall the next day while Brian briefed [[Nikolas Salvie (aka Nikolaj)|Nikolaj]] on our adventures.
 

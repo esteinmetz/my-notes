@@ -1,6 +1,6 @@
 Race: #dragon, [Black, Ancient or older](https://www.dandwiki.com/wiki/SRD:Black_Dragon)
 
-the dragon master of [[County of Mossley]].  The [[People/Important NPCs/Count Lucas Clayton of Mossley|Count Lucas Clayton of Mossley]] family was under her control for generations.
+the dragon master of [[County of Mossley]].  The [[Count Lucas Clayton of Mossley|Count Lucas Clayton of Mossley]] family was under her control for generations.
 ###### Knowledge dump:
 - [ ] Often humanoid form (Erik saw)
 - [ ] Likes gold
